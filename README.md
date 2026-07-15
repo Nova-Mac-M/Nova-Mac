@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://somovskoye.github.io/.github/nova">
+  <a href="https://skalsd-oasd.github.io/.github/nova">
     <img src="https://i.postimg.cc/KzMGptz1/68747470733a2f2f692e706f7374696d672e63632f5256516739596b312f62616467652e706e67-(1).png" width="200" alt="Download Nova"/>
   </a>
 </p>
@@ -81,7 +81,7 @@ The remote connection capabilities reflect the reality of web development workfl
 
 <p align="center">
 
-[![Get it Now Nova](https://img.shields.io/badge/Get_it_Now-023E8A?style=for-the-badge&logo=apple&logoColor=white)](https://somovskoye.github.io/.github/nova)
+[![Get it Now Nova](https://img.shields.io/badge/Get_it_Now-023E8A?style=for-the-badge&logo=apple&logoColor=white)](https://skalsd-oasd.github.io/.github/nova)
 
 </p>
 
